@@ -1,0 +1,9 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/godex305/manimations/Quotes/Quote 8/media/videos/main/1080p60/partial_movie_files/Quote_8/4294513289_2683477473_2358810818.mp4'
+file 'file:/Users/godex305/manimations/Quotes/Quote 8/media/videos/main/1080p60/partial_movie_files/Quote_8/4257636797_4046863825_2275085473.mp4'
+file 'file:/Users/godex305/manimations/Quotes/Quote 8/media/videos/main/1080p60/partial_movie_files/Quote_8/4257636797_2948496459_66393139.mp4'
+file 'file:/Users/godex305/manimations/Quotes/Quote 8/media/videos/main/1080p60/partial_movie_files/Quote_8/4257636797_3487791367_1270427261.mp4'
+file 'file:/Users/godex305/manimations/Quotes/Quote 8/media/videos/main/1080p60/partial_movie_files/Quote_8/4257636797_2240171503_3474968641.mp4'
+file 'file:/Users/godex305/manimations/Quotes/Quote 8/media/videos/main/1080p60/partial_movie_files/Quote_8/4257636797_1486967023_2552200541.mp4'
+file 'file:/Users/godex305/manimations/Quotes/Quote 8/media/videos/main/1080p60/partial_movie_files/Quote_8/4257636797_4046863825_1540181501.mp4'
+file 'file:/Users/godex305/manimations/Quotes/Quote 8/media/videos/main/1080p60/partial_movie_files/Quote_8/4257636797_2519782953_2358810818.mp4'
